@@ -1,6 +1,5 @@
 # ============================================================
 #  🧠 BRAIN TUMOR DETECTION — BiGain Token Compression
-#  Kaggle + GitHub Edition  |  Clean · Commented · Accurate
 # ============================================================
 #
 #  WHAT THIS NOTEBOOK DOES
